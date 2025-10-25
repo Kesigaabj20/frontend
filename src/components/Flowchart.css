@@ -1,0 +1,31 @@
+.flowchart-container {
+  width: 100%;
+  background: var(--dark-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  position: relative;
+  z-index: 1;
+}
+
+.flowchart-svg {
+  width: 100%;
+  height: 500px;
+  background: var(--dark-bg);
+}
+
+.flowchart-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  color: var(--text-gray);
+  font-size: 1.1rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .flowchart-svg {
+    height: 400px;
+  }
+}
